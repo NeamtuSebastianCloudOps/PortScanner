@@ -1,36 +1,71 @@
-PortScanner — Go Network Port Scanner
+# PortScanner — Go Network Port Scanner
 
-A lightweight network port scanner developed in Golang as a personal project to practice network programming, TCP/IP concepts, and socket communication.
+A lightweight, command-line network port scanner written in Go, developed to explore network programming, TCP/IP protocols, and socket communication.
 
-Overview
+## Overview
 
-PortScanner is a command-line networking project designed to check network ports and help identify accessible services on a target system.
+PortScanner is a personal networking project designed to scan TCP ports and identify accessible services on a target system.
 
-The main purpose of this project is to gain practical experience with network connections and understand how port scanning works.
+The project focuses on developing practical skills in network programming, understanding network communication, and working with Go's networking capabilities.
 
-Technologies Used
+## Features
 
-Go (Golang) — Programming language
+- TCP port scanning
+- Open port detection
+- Lightweight command-line application
+- Linux-based development environment
 
-TCP/IP Networking — Network communication concepts
+## Technologies Used
 
-Linux — Development environment
+| Technology | Purpose |
+|---|---|
+| Go (Golang) | Application development |
+| TCP/IP | Network communication |
+| Linux | Development environment |
+| Git & GitHub | Version control |
 
-Git & GitHub — Version control
+## Getting Started
 
-Installation
+### Prerequisites
 
-1. Clone the repository
+- Go installed
+- Git installed
+- Terminal access
 
+### Installation & Usage
+
+**1. Clone the repository**
+
+```bash
 git clone https://github.com/NeamtuSebastianCloudOps/PortScanner.git
+```
 
-2. Navigate to the project directory
+**2. Navigate to the project directory**
 
+```bash
 cd PortScanner/GO
+```
 
-3. Run the application
+**3. Run the application**
 
-If the Go source files are directly inside the GO folder and belong to the same executable package:
-
+```bash
 go run *.go
+```
 
+## Learning Objectives
+
+- Understand TCP/IP networking fundamentals.
+- Gain hands-on experience with socket communication.
+- Explore network port scanning techniques.
+- Develop practical Go programming skills.
+- Strengthen networking and infrastructure knowledge.
+
+## Disclaimer
+
+This project is intended for educational purposes and authorized network testing only. Always obtain permission before scanning systems you do not own.
+
+## Author
+
+**Sebastian Neamtu**
+
+[GitHub Profile](https://github.com/NeamtuSebastianCloudOps)
